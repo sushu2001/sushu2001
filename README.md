@@ -5,11 +5,9 @@
 ### SWE II @ OpenGov | Building Multi-Agent AI Developer Tools & Distributed Systems
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://sushant-awathare.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushant-awathare)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sushant-awathare/)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sushantawathare212@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1100%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sushantawathare/)
-
-![Profile Views](https://komarev.com/ghpvc/?username=sushu2001&color=blueviolet&style=flat-square&label=Profile+Views)
+[![LeetCode](https://img.shields.io/badge/LeetCode-1100%2B_Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/underRater/)
 
 </div>
 
