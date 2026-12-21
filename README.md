@@ -1,4 +1,4 @@
-<h1 >Hi 👋, I'm Sushant Sudhakar Awathare</h1>
+<h1 >Hi 👋, I'm Sushant Awathare</h1>
 <h3 >A Software Development Engineer </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sushu2001&label=Profile%20views&color=0e75b6&style=flat" alt="sushu2001" /> </p>
